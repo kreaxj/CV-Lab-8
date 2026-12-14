@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Данные не хранятся в репозитории
+data/
+*.zip
+*.tar
+*.tar.gz
+
+# Временные файлы
+artifacts/*.log
+artifacts/montage.png
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

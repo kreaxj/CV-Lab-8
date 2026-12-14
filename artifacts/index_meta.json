@@ -1,0 +1,12 @@
+{
+  "database_size": 2000,
+  "requested_images": 2000,
+  "skipped_images": 0,
+  "n_clusters": 1024,
+  "vector_dim": 1024,
+  "base_images_dir": "data/VOCdevkit/VOC2007/JPEGImages",
+  "database_csv": "artifacts/database.csv",
+  "vectors_npy": "artifacts/bow_vectors.npy",
+  "seed": 42,
+  "build_seconds": 210.24
+}

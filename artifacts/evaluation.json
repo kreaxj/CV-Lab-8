@@ -1,0 +1,92 @@
+{
+  "database_size": 2000,
+  "vocabulary_size": 1024,
+  "queries": 300,
+  "metrics": {
+    "P@1": 0.3667,
+    "P@5": 0.32,
+    "P@10": 0.3367
+  },
+  "per_class": {
+    "horse": {
+      "queries": 22,
+      "P@10": 0.5045
+    },
+    "car": {
+      "queries": 54,
+      "P@10": 0.3907
+    },
+    "person": {
+      "queries": 132,
+      "P@10": 0.572
+    },
+    "bird": {
+      "queries": 21,
+      "P@10": 0.1762
+    },
+    "dog": {
+      "queries": 33,
+      "P@10": 0.2333
+    },
+    "cat": {
+      "queries": 11,
+      "P@10": 0.1909
+    },
+    "cow": {
+      "queries": 9,
+      "P@10": 0.2222
+    },
+    "sheep": {
+      "queries": 5,
+      "P@10": 0.16
+    },
+    "motorbike": {
+      "queries": 13,
+      "P@10": 0.3769
+    },
+    "boat": {
+      "queries": 9,
+      "P@10": 0.2222
+    },
+    "bus": {
+      "queries": 8,
+      "P@10": 0.4375
+    },
+    "aeroplane": {
+      "queries": 7,
+      "P@10": 0.1429
+    },
+    "chair": {
+      "queries": 30,
+      "P@10": 0.3933
+    },
+    "bottle": {
+      "queries": 13,
+      "P@10": 0.3308
+    },
+    "bicycle": {
+      "queries": 16,
+      "P@10": 0.3937
+    },
+    "sofa": {
+      "queries": 22,
+      "P@10": 0.3864
+    },
+    "pottedplant": {
+      "queries": 13,
+      "P@10": 0.2923
+    },
+    "diningtable": {
+      "queries": 13,
+      "P@10": 0.4
+    },
+    "train": {
+      "queries": 11,
+      "P@10": 0.2091
+    },
+    "tvmonitor": {
+      "queries": 4,
+      "P@10": 0.375
+    }
+  }
+}

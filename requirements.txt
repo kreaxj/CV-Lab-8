@@ -1,0 +1,7 @@
+opencv-python-headless>=4.10,<5
+numpy>=1.26,<3
+pandas>=2.1,<4
+scikit-learn>=1.4,<2
+Pillow>=10,<14
+streamlit>=1.36,<2
+tqdm>=4.66,<5
