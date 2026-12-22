@@ -11,7 +11,6 @@ from src.search import ImageSearchIndex
 
 st.set_page_config(page_title="Поиск похожих изображений", layout="wide")
 st.title("Поиск похожих изображений")
-st.caption("SIFT + BoW + K-Means + cosine kNN")
 
 
 @st.cache_resource
@@ -27,9 +26,7 @@ try:
 except Exception as exc:
     st.error(f"Не удалось загрузить индекс: {exc}")
     st.info(
-        "Сначала обучите K-Means и постройте индекс:\n\n"
-        "`python -m src.train_vocab ...`\n\n"
-        "`python -m src.build_index ...`"
+        "Сначала обучите K-Means и постройте индекс"
     )
     st.stop()
 
@@ -51,6 +48,7 @@ if uploaded_file is not None:
     if st.button("Найти похожие"):
         image_bgr = cv2.cvtColor(np.array(image), cv2.COLOR_RGB2BGR)
         results = index.search(image_bgr, k=k)
+        #results = [r for r in results if r["distance"] < 0.25]
 
         if not results:
             st.warning("На изображении не найдено SIFT-дескрипторов")

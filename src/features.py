@@ -3,7 +3,6 @@ import numpy as np
 
 
 def extract_sift_descriptors(image_bgr: np.ndarray) -> np.ndarray:
-    """Извлекает SIFT-дескрипторы. Возвращает массив (N, 128) float32."""
     if image_bgr is None or image_bgr.size == 0:
         return np.empty((0, 128), dtype=np.float32)
 
@@ -18,7 +17,6 @@ def extract_sift_descriptors(image_bgr: np.ndarray) -> np.ndarray:
 
 
 def image_to_bow_vector(image_bgr: np.ndarray, kmeans) -> np.ndarray:
-    """Кодирует изображение в нормированную гистограмму визуальных слов."""
     descriptors = extract_sift_descriptors(image_bgr)
     n_clusters = int(kmeans.n_clusters)
 
